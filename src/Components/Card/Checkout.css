@@ -1,0 +1,95 @@
+.checkout-step {
+    max-width: 420px;
+    margin: 40px auto;
+    padding: 25px 20px;
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.12);
+    text-align: center;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    transition: all 0.3s ease-in-out;
+}
+
+.checkout-step input,
+.checkout-step textarea {
+    width: 100%;
+    padding: 12px 14px;
+    margin: 12px 0;
+    border: 1.5px solid #ccc;
+    border-radius: 10px;
+    outline: none;
+    font-size: 16px;
+    transition: 0.2s;
+    resize: none;
+}
+
+.checkout-step button {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 12px 20px;
+    background-color: rgb(247, 133, 2);
+    border: none;
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    border-radius: 12px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.checkout-step div {
+    font-size: 18px;
+    font-weight: 500;
+    margin: 20px 0;
+    color: #333;
+}
+
+a {
+    text-decoration: none;
+}
+
+@media (max-width: 768px) {
+    .checkout-step {
+        max-width: 90%;
+        padding: 20px 15px;
+    }
+
+    .checkout-step input,
+    .checkout-step textarea {
+        font-size: 15px;
+        padding: 10px 12px;
+    }
+
+    .checkout-step button {
+        font-size: 15px;
+        padding: 10px 16px;
+    }
+}
+
+@media (max-width: 480px) {
+    .checkout-step {
+        max-width: 95%;
+        padding: 18px 12px;
+        border-radius: 12px;
+    }
+
+    .checkout-step input,
+    .checkout-step textarea {
+        font-size: 14px;
+        padding: 8px 10px;
+    }
+
+    .checkout-step button {
+        font-size: 14px;
+        border-radius: 10px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .checkout-step div {
+        font-size: 16px;
+    }
+}
